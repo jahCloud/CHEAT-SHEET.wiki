@@ -1,5 +1,5 @@
 #### Build Docker Image
-```docker
+```yml
 docker build -t tagname .
 ```
 
