@@ -1,7 +1,7 @@
-``` powershell
-sudo apt-get update
-sudo apt-get install nginx
-```
+ ```powershell
+ sudo apt-get update
+ sudo apt-get install nginx
+ ```
 
 ``` shell
 sudo apt-get update
