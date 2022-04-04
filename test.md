@@ -1,4 +1,4 @@
-``` bash
+``` powershell
 sudo apt-get update
 sudo apt-get install nginx
 ```
@@ -8,12 +8,12 @@ sudo apt-get update
 sudo apt-get install nginx
 ```
 
-``` linux
+``` cpp
 sudo apt-get update
 sudo apt-get install nginx
 ```
 
-``` sh
+``` bash
 sudo apt-get update
 sudo apt-get install nginx
 ```
