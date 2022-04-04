@@ -3,14 +3,13 @@
  sudo apt-get install nginx
  ```
 
-``` shell
+```shell
 sudo apt-get update
 sudo apt-get install nginx
 ```
 
-``` cpp
-sudo apt-get update
-sudo apt-get install nginx
+```bash
+sudo cd /apt-get/update
 ```
 
 ``` bash
@@ -18,7 +17,4 @@ sudo apt-get update
 sudo apt-get install nginx
 ```
 
-``` zsh
-> > sudo apt-get update
-> > sudo apt-get install nginx
-```
+
