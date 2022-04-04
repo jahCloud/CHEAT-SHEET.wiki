@@ -50,15 +50,15 @@ sudo systemctl reload nginx
   `/var/www/html`
 
 * Server Configuration
-  /etc/nginx/
-  /etc/nginx/nginx.conf
-  /etc/nginx/sites-available/default
-  /etc/nginx/sites-enabled/
+  <br />`/etc/nginx/`
+  <br />`/etc/nginx/nginx.conf`
+  <br />`/etc/nginx/sites-available/default`
+  <br />`/etc/nginx/sites-enabled/`
 
 * Server logs
-  `/var/log/nginx/access.log` Any web request is recorded
-  `/var/log/nginx/error.log` 
-  nginx process's systemd logs:
+  <br />`/var/log/nginx/access.log` Any web request is recorded
+  <br />`/var/log/nginx/error.log` 
+  <br />nginx process's systemd logs:
   ``` shell
   sudo journalctl -u nginx
   ```
