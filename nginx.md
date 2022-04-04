@@ -1,0 +1,64 @@
+## [Install nginx]()
+
+On ubuntu
+```shell
+sudo apt-get update
+sudo apt-get install nginx
+```
+
+## [Check Status of nginx]()
+```shell
+sudo systemctl status nginx
+```
+
+## [Config file]()
+```
+sudo nano /etc/nginx/nginx.conf
+```
+
+## [Check your configuration file]()
+* Check syntax after any change
+```shell
+sudo nginx -t
+```
+
+## [Enable/Disable nginx]()
+```shell
+sudo systemctl enable nginx
+```
+```shell
+sudo systemctl disable nginx
+```
+
+## [Stop/Start/Restart/Reload nginx]()
+```shell
+sudo systemctl stop nginx
+```
+```shell
+sudo systemctl start nginx
+```
+```shell
+sudo systemctl restart nginx
+```
+```shell
+sudo systemctl reload nginx
+```
+
+## [nginx Files and Directories]()
+
+* Content
+  `/var/www/html`
+
+* Server Configuration
+  /etc/nginx/
+  /etc/nginx/nginx.conf
+  /etc/nginx/sites-available/default
+  /etc/nginx/sites-enabled/
+
+* Server logs
+  `/var/log/nginx/access.log` Any web request is recorded
+  `/var/log/nginx/error.log` 
+  nginx process's systemd logs:
+  ```shell
+  sudo journalctl -u nginx
+  ```
