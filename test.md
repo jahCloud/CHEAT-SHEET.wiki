@@ -1,24 +1,24 @@
-```bash
+``` bash
 sudo apt-get update
 sudo apt-get install nginx
 ```
 
-```shell
+``` shell
 sudo apt-get update
 sudo apt-get install nginx
 ```
 
-```linux
+``` linux
 sudo apt-get update
 sudo apt-get install nginx
 ```
 
-```sh
+``` sh
 sudo apt-get update
 sudo apt-get install nginx
 ```
 
-```zsh
+``` zsh
 sudo apt-get update
 sudo apt-get install nginx
 ```
