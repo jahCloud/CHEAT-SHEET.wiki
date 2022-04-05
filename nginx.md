@@ -1,3 +1,13 @@
+nginx
+asynchronous, non-blocking, events-driven architecture
+
+apache (HTTP server)
+multi-processing modules (MPMs)
+* mpm_prefork
+* mpm_worker
+* mpm_event
+
+
 ## [Install nginx]()
 
 On ubuntu
@@ -44,20 +54,20 @@ sudo systemctl restart nginx
 sudo systemctl reload nginx
 ```
 
-## [nginx Files and Directories]()
+## [nginx files and directories]()
 
 * Content
-  `/var/www/html`
+  <br />`/var/www/html` default content path
 
 * Server Configuration
-  <br />`/etc/nginx/`
-  <br />`/etc/nginx/nginx.conf`
-  <br />`/etc/nginx/sites-available/default`
+  <br />`/etc/nginx/` default nginx configuration directory
+  <br />`/etc/nginx/nginx.conf` primary nginx configuration file
+  <br />`/etc/nginx/sites-available/default` default nginx server block file
   <br />`/etc/nginx/sites-enabled/`
 
 * Server logs
-  <br />`/var/log/nginx/access.log` Any web request is recorded
-  <br />`/var/log/nginx/error.log` 
+  <br />`/var/log/nginx/access.log`
+  <br />`/var/log/nginx/error.log`
   <br />nginx process's systemd logs:
   ``` shell
   sudo journalctl -u nginx
